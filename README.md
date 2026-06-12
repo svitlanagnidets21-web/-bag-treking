@@ -79,3 +79,4 @@ git push -u origin main
 ```
 
 > **Примітка:** файли `.env`, `node_modules/`, `.next/` і база даних SQLite не потрапляють у git — їх потрібно створити локально після клонування (`npm install`, `cp .env.example .env`, `npm run db:migrate`, `npm run db:seed`).
+# -bag-treking
